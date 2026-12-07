@@ -1,6 +1,6 @@
 <div align="center">
 
-  <a href="https://quest.rfbd.shop">
+  <a href="https://quest.rfbd.shop/?source=github">
     <img src="https://quest.rfbd.shop/assets/uploads/Rock-Quest.webp" alt="Rock-Quest Logo" width="140" height="140" style="border-radius:28px; margin-bottom:14px;" />
   </a>
 
@@ -8,12 +8,12 @@
 
   <p><strong>Complete any Discord playtime quest and earn Discord Orbs in 15 minutes — without downloading huge 100 GB games.</strong></p>
 
-  [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white&style=for-the-badge)](https://quest.rfbd.shop)
+  [![Platform: Windows](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white&style=for-the-badge)](https://quest.rfbd.shop/?source=github)
   [![Discord Community](https://img.shields.io/badge/Discord-Support%20Server-5865F2?logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/ndMRNheQHb)
   [![Release](https://img.shields.io/badge/Release-v1.0.3-5865F2?logo=github&logoColor=white&style=for-the-badge)](../../releases/latest)
-  [![Version: 1.0.3](https://img.shields.io/badge/Version-v1.0.3-5865F2?logo=discord&logoColor=white&style=for-the-badge)](https://quest.rfbd.shop)
+  [![Version: 1.0.3](https://img.shields.io/badge/Version-v1.0.3-5865F2?logo=discord&logoColor=white&style=for-the-badge)](https://quest.rfbd.shop/?source=github)
   [![License: MIT](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)](LICENSE)
-  [![Status: Undetected](https://img.shields.io/badge/Status-100%25%20Undetected%20%26%20Safe-brightgreen?style=for-the-badge)](https://quest.rfbd.shop)
+  [![Status: Undetected](https://img.shields.io/badge/Status-100%25%20Undetected%20%26%20Safe-brightgreen?style=for-the-badge)](https://quest.rfbd.shop/?source=github)
 
   <br/>
 
@@ -34,7 +34,7 @@
       <img src="https://img.shields.io/badge/🌐%20View%20Live%20Discord%20Quests-1e1f22?style=for-the-badge&logo=googlechrome&logoColor=white" height="42" alt="View Live Quests" />
     </a>
     &nbsp;&nbsp;
-    <a href="https://quest.rfbd.shop">
+    <a href="https://quest.rfbd.shop/?source=github">
       <img src="https://img.shields.io/badge/⚡%20Official%20Website-2b2d31?style=for-the-badge" height="42" alt="Official Website" />
     </a>
   </p>
@@ -70,7 +70,7 @@ Downloading full 80GB–120GB games just to get a 15-minute reward is a massive 
 ### 🕹️ Verified Game Launcher & Simulation
 *Simulate any game process cleanly in user-mode space to trigger Discord playtime detection:*
 <br/><br/>
-<a href="https://quest.rfbd.shop">
+<a href="https://quest.rfbd.shop/?source=githubp">
   <img src="https://quest.rfbd.shop/assets/uploads/games.webp" alt="Rock-Quest Game Launcher Screen" width="850" style="border-radius:10px; box-shadow: 0 8px 30px rgba(0,0,0,0.5);" />
 </a>
 
@@ -87,7 +87,7 @@ Downloading full 80GB–120GB games just to get a 15-minute reward is a massive 
 
 ---
 
-## <a href="https://quest.rfbd.shop"><img src="https://quest.rfbd.shop/assets/gamepad.png" width="26" height="26" valign="middle" alt="Gamepad Icon" /></a> Active Quests (Nov 15,2026)
+## <a href="https://quest.rfbd.shop/?source=github"><img src="https://quest.rfbd.shop/assets/gamepad.png" width="26" height="26" valign="middle" alt="Gamepad Icon" /></a> Active Quests (Nov 15,2026)
 
 Rock-Quest comes with verified game signatures for all promotional Discord quests:
 
@@ -152,14 +152,14 @@ Rock-Quest is designed to avoid risky account modifications, code injection, sel
 ## 🌐 Official Links & Support
 
 * 💬 **Discord Support & Community:** [Join our Discord Server (discord.gg/ndMRNheQHb)](https://discord.gg/ndMRNheQHb)
-* 🌍 **Official Website:** [https://quest.rfbd.shop](https://quest.rfbd.shop)
+* 🌍 **Official Website:** [https://quest.rfbd.shop](https://quest.rfbd.shop/?source=github)
 * 📜 **Live Quests Hub:** [https://quest.rfbd.shop/quests.php](https://quest.rfbd.shop/quests.php)
 * 📦 **Releases:** [GitHub Releases](../../releases/latest)
 
 ---
 
 <div align="center">
-  <a href="https://quest.rfbd.shop">
+  <a href="https://quest.rfbd.shop/?source=github">
     <img src="https://quest.rfbd.shop/assets/gamepad.png" alt="Rock-Quest Game Controller Artwork" width="180" style="margin-bottom: 12px; filter: drop-shadow(0px 8px 20px rgba(88, 101, 242, 0.35)); cursor: pointer;" />
   </a>
   <p><strong>Powering safe, fast, and automated Discord Quest completion.</strong></p>
